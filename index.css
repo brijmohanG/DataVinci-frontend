@@ -1,0 +1,279 @@
+body{
+    height: 400vw;
+}
+.banner-image-container{
+    display: none;
+}
+.single-banner-image{
+    display: none;
+}
+
+.header-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+}
+.headder-paragraph{
+    display: none;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    height: 10px;
+}
+
+.logo{
+    height: 30px;
+}
+
+.header-icon-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80px;
+}
+
+.menu-list-items{
+    display: none;
+    list-style: none;
+}
+
+.footer-container{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 20px;
+}
+
+.umf-paragraph{
+    background-color: #666666;
+    width: 250px;
+    height: 45px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    cursor: pointer;
+}
+
+.umf-span {
+    height: 8px;
+    width: 25px;
+    border: 2px solid #000; /* adjust thickness and color as needed */
+    border-radius: 50%;     /* this makes it a circle */
+    text-align: center;
+    padding-bottom: 23px;
+    margin-right: 5px;
+    
+}
+
+.card-container{
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+     padding: 20px;
+     border-radius: 10px;
+     display: none;
+     cursor: pointer;
+}
+
+
+.card-message-heading{
+    font-size: 19px;
+}
+
+.umf-parameter{
+    width: 120px; 
+    padding-right: 40px;
+}
+
+.rating-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.rating-icons{
+    color: #F1B434;
+}
+
+.rating-reviews-span{
+    font-size: 10px;
+}
+
+.certificate-container{
+    display: flex;
+}
+
+.certificate-image{
+    height: 40px;
+    width: 40px;
+}
+.payment-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* .payment-span{
+    margin-top: 0px;
+} */
+.payment-span-botton{
+    margin-top: -10px;
+}
+.one-time-payment{
+    background-color: #F1B434;
+    padding-top:10px ;
+    padding-bottom:-60px ;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 15px;
+    color: #ffffff;
+}
+.subscribe-and-pay{
+    padding-top:10px ;
+    padding-bottom:-60px ;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 15px;
+    border-style: solid;
+    border-color: #F1B434;
+    margin-left: 5px;
+    border-width: 1px;
+}
+.payment{
+    display: flex;
+    font-size: 8px;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+}
+
+.payment-paragraph{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+.quantity-selector-container{
+    display: flex;
+    justify-content: space-between;
+}
+.quantity-selector{
+    background-color: #F1B434;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    width: 100px;
+    font-size: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/* .cart-container{
+    display: flex;
+    justify-content: space-between;
+} */
+
+.cart-add-button{
+    background-color: #313131;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 13px;
+    font-size: 12px;
+    width: 150px;
+    text-align: center;
+}
+
+.beauty-bundle-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-image-selecter-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 150px;
+}
+
+.image-selector{
+    height: 60px;
+}
+
+.price-paragraph{
+    font-size: 12px;
+    text-align: center;
+}
+
+.discount{
+    text-decoration: line-through;
+    margin-right: 4px;
+}
+
+.save-message{
+    color: #09801A;
+    margin-left: 4px;
+}
+
+.add-bundle-cart-button{
+    background-color: #313131;
+    color: #ffffff;
+    font-size: 12px;
+    text-align: center;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+@media screen and (min-width: 760px){
+    .header-container{
+        align-items: center;
+    }
+    .logo{
+        height: 50px;
+    }
+    .menu-button{
+        display: none;
+    }
+    .header-paragraph-message{
+        border-style: solid;
+        border-width: 1px;
+        padding: 8px;
+        border-radius: 15px;
+    }
+    .headder-paragraph{
+        display: block;
+    }
+    .banner-and-footer-container{
+        display: flex;
+    }
+
+    .banner{
+        width: 50vw;
+    }
+    .banner-image{
+        height:250px;
+        width: 25vw;
+    }
+    .single-banner-image{
+        width: 50vw;
+        display: block;
+    }
+    .banner-image-container{
+        display: flex;
+        width: 50vw;
+    }
+    .certificate-image{
+        height: 80px;
+        
+        width:80px;
+    }
+    .payment-message-paragraph{
+        font-size: 13px;
+        margin-top: 20px;
+    }
+    .subscription-message-paragraph{
+        font-size: 13px;
+        margin-top: 20px;
+    }
+}
